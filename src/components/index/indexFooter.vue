@@ -32,9 +32,9 @@
 					.top_div.d-flex.align-items-center
 						h3 追蹤我們
 						.d-flex.contact_way_icon
-							a(href="https://www.facebook.com/wonderfulMattres" target="_blank")
+							a(href="https://www.facebook.com/imagingmattress/" target="_blank")
 								.icon.fb
-							a(href="https://instagram.com/wonderfulmattress?igshid=YWJhMjlhZTc=" target="_blank")
+							a(href="https://www.instagram.com/imagingmattress/" target="_blank")
 								.icon.ig
 							a(href="https://lin.ee/MO8qYZ9" target="_blank")
 								.icon.line
@@ -57,33 +57,31 @@
 
 <script>
 export default {
-  name: 'indexFooter',
-  components: {
-  },
-  props: {
-  },
+  name: "indexFooter",
+  components: {},
+  props: {},
   data() {
     return {
       cart_items_count: 0,
-    }
+    };
   },
   mounted() {
-    this.checkSwiperLoaded()
+    this.checkSwiperLoaded();
   },
   methods: {
     checkSwiperLoaded() {
-      this.$emit('check-swiper-loaded')
+      this.$emit("check-swiper-loaded");
     },
     number_style() {
-      let count = this.cart_items_count
-      if (count > 9 && count <= 99) return 'last_than_99'
-      if (count > 99 && count <= 999) return 'last_than_999'
-      if (count > 999) return 'last_than_9999'
+      let count = this.cart_items_count;
+      if (count > 9 && count <= 99) return "last_than_99";
+      if (count > 99 && count <= 999) return "last_than_999";
+      if (count > 999) return "last_than_9999";
     },
   },
-}
+};
 </script>
 
 <style scoped>
-@import '/assets/scss/index_footer.scss';
+@import "/assets/scss/index_footer.scss";
 </style>

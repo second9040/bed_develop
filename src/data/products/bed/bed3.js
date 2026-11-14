@@ -1,6 +1,6 @@
 export default {
 
-  name: '綿Q托付床墊-2.54cm乳膠',
+  name: 'Q彈緊實｜Q彈簧',
   tag_ch: ['軟硬適中', '家用型', '高強度串聯', '2.54cm乳膠', 'Q彈簧'],
   tag_en: ['medium_hardness', 'home_use', 'high_strength_series', '2.54cm_latex', 'Q_spring'],
   deliverService: {
@@ -42,9 +42,9 @@ export default {
     ],
     hardness_degree: 3,
     image_intro: [
-      '/assets/images/product/bed/3/structure.jpg',
-      '/assets/images/product/bed/3/feature.jpg',
-      '/assets/images/product/bed/3/size.jpg'
+      '/assets/images/product/bed/3/structure.jpg?261114',
+      '/assets/images/product/bed/3/feature.jpg?261114',
+      '/assets/images/product/bed/3/size.jpg?261114'
     ],
     tab_content: [
       {

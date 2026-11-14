@@ -1,6 +1,6 @@
 
 export default {
-  name: '綿雲舒壓床墊-1cm乳膠',
+  name: '無感翻身｜獨立筒',
   tag_ch: ['偏軟', '家用型', '獨立筒', '1cm乳膠', '直排式'],
   tag_en: ['soft', 'home_use', 'individual_spring', '1cm_latex', 'straight_through_type'],
   deliverService: {
@@ -40,9 +40,9 @@ export default {
     ],
     hardness_degree: 6,
     image_intro: [
-      '/assets/images/product/bed/2/structure.jpg',
-      '/assets/images/product/bed/2/feature.jpg',
-      '/assets/images/product/bed/2/size.jpg'
+      '/assets/images/product/bed/2/structure.jpg?2611114',
+      '/assets/images/product/bed/2/feature.jpg?2611114',
+      '/assets/images/product/bed/2/size.jpg?2611114'
     ],
     tab_content: [
       {

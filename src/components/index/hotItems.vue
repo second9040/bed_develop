@@ -1,7 +1,7 @@
 <template lang="pug">
   section#hot_items.section
     .container
-      h2.text-center(data-aos='fade-up') 製床所2024熱銷商品
+      h2.text-center(data-aos='fade-up') 熱銷產品
       .title_desc.text-center(data-aos='fade-up') 台灣職人手作，品質保證、高CP值首選
 
       .hot_items_tabs(data-aos='fade-up')
@@ -33,16 +33,16 @@
                 .px-3.pb-4
                   h4 {{ item.name }}
                   //- p.price NT$ {{ addComma(item.price) }} 起
-                  p {{ item.desc }}
-                  .hardness_degree_div.d-flex
-                    .text_circle 軟
-                    .mx-1.d-flex.align-items-center
-                      .degree_item(
-                        v-for="count in 7"
-                        :class="{ 'active': item.hardness_degree == count }"
-                      )
-                      //- p.m-0 硬度: {{ item.hardness_degree }}
-                    .text_circle 硬
+                  //- p {{ item.desc }}
+                  //- .hardness_degree_div.d-flex
+                  //-   .text_circle 軟
+                  //-   .mx-1.d-flex.align-items-center
+                  //-     .degree_item(
+                  //-       v-for="count in 7"
+                  //-       :class="{ 'active': item.hardness_degree == count }"
+                  //-     )
+                  //-     //- p.m-0 硬度: {{ item.hardness_degree }}
+                  //-   .text_circle 硬
                   button.button.btn.btn-outline-primary(type="button" @click="viewMore(item)") 了解更多
             .swiper-pagination
             .swiper-button-next
@@ -95,7 +95,7 @@ export default {
         item_1: [
           {
             img: "/assets/images/product/bed/1/card.jpg",
-            name: "淺波舒眠床墊-1cm乳膠",
+            name: "硬啦超穩｜高碳鋼硬床",
             price: 6800,
             desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
             hardness_degree: 4,
@@ -108,7 +108,7 @@ export default {
           },
           {
             img: "/assets/images/product/bed/2/card.jpg",
-            name: "綿雲舒壓床墊-1cm乳膠",
+            name: "無感翻身｜獨立筒",
             price: 6800,
             desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
             hardness_degree: 3,
@@ -121,7 +121,7 @@ export default {
           },
           {
             img: "/assets/images/product/bed/3/card.jpg",
-            name: "綿Q托付床墊-2.54cm乳膠",
+            name: "Q彈緊實｜Q彈簧",
             price: 9000,
             desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
             hardness_degree: 4,
@@ -134,7 +134,7 @@ export default {
           },
           {
             img: "/assets/images/product/bed/4/card.jpg",
-            name: "涼感魔力彈韌床墊-2.54cm乳膠",
+            name: "小奢柔軟｜飯店合金",
             price: 13800,
             desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
             hardness_degree: 3,
@@ -142,6 +142,19 @@ export default {
             main_cat_en: "mattresses",
             product_type: "titanium_spring",
             product_hash: 1,
+            cat: "hardness",
+            sub_cat: "soft_with_support",
+          },
+          {
+            img: "/assets/images/product/bed/13/card.jpg",
+            name: "穩貼睏飽｜蜂巢獨立筒",
+            price: 13800,
+            desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
+            hardness_degree: 3,
+            product_id: 13,
+            main_cat_en: "mattresses",
+            product_type: "pocket_spring",
+            product_hash: 5,
             cat: "hardness",
             sub_cat: "soft_with_support",
           },

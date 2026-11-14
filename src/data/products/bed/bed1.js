@@ -1,5 +1,5 @@
 export default {
-  name: '淺波舒眠床墊-1cm乳膠',
+  name: '硬啦超穩｜高碳鋼硬床',
 
   tag_ch: ['硬有服貼', '家用型', '高強度串聯', '1cm乳膠', '高碳鋼'],
   tag_en: ['hard_and_sticky', 'home_use', 'high_strength_series', '1cm_latex', 'high_carbon_steel'],
@@ -40,9 +40,9 @@ export default {
     ],
     hardness_degree: 6,
     image_intro: [
-      '/assets/images/product/bed/1/structure.jpg',
-      '/assets/images/product/bed/1/feature.jpg',
-      '/assets/images/product/bed/1/size.jpg'
+      '/assets/images/product/bed/1/structure.jpg?2611114',
+      '/assets/images/product/bed/1/feature.jpg?2611114',
+      '/assets/images/product/bed/1/size.jpg?2611114'
     ],
     tab_behavior: 'scroll',
     tab_content: [

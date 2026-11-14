@@ -10,3 +10,4 @@ export { default as hard_spring_4 } from './bed9.js';
 export { default as pocket_spring_2 } from './bed10.js';
 export { default as pocket_spring_3 } from './bed11.js';
 export { default as pocket_spring_4 } from './bed12.js';
+export { default as pocket_spring_5 } from './bed13.js';

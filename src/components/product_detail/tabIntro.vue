@@ -2,14 +2,14 @@
   .col-lg-9.col-md-12.tabIntro
     .tabs
       ul.nav
-        li.nav-item(
-          v-for="(tab_obj, index) in item.tab_content" 
-          :key="index" 
-          @click="scrollToTab(index)"
-          :class="{ active: activeTab === index + 1 }"
-        ) {{ tab_obj.tab }}
+        //- li.nav-item(
+        //-   v-for="(tab_obj, index) in item.tab_content" 
+        //-   :key="index" 
+        //-   @click="scrollToTab(index)"
+        //-   :class="{ active: activeTab === index + 1 }"
+        //- ) {{ tab_obj.tab }}
         
-        hr.tab_bottom_line.mt-0
+        //- hr.tab_bottom_line.mt-0
 
         // tab + 列出所有圖片 + 滾動
         //- template(v-if="item.tab_behavior == 'scroll' && item.image_intro.length > 0")
@@ -90,23 +90,21 @@ const require = (imgPath) => {
   try {
     let check_url = location.href.includes("bed_develop") ? "/bed_develop/" : "/..";
     const handlePath = imgPath.replace("@", "../.." + check_url);
-    return new URL(handlePath, import.meta.url).href
+    return new URL(handlePath, import.meta.url).href;
   } catch (err) {
-    console.warn(err)
+    console.warn(err);
   }
-}
-
+};
 
 export default {
-  name: 'tabIntro',
-  components: {
-  },
+  name: "tabIntro",
+  components: {},
   data() {
     return {
       activeTab: 1,
       content: null,
       deliver: null,
-    }
+    };
   },
   props: {
     item: {
@@ -115,11 +113,11 @@ export default {
   },
   methods: {
     getImagePath(img) {
-      return require(`@/${img}`)
+      return require(`@/${img}`);
     },
     selectTab(index) {
       // this.content = this.item.tab_content[index];
-      this.activeTab = index + 1
+      this.activeTab = index + 1;
     },
     scrollToTab(index) {
       // if (this.item.tab_behavior !== 'scroll') {
@@ -138,7 +136,7 @@ export default {
 
           window.scrollTo({
             top: offsetPosition,
-            behavior: 'smooth', // 平滑滾動，會比較舒服
+            behavior: "smooth", // 平滑滾動，會比較舒服
           });
         }
       });
@@ -146,12 +144,12 @@ export default {
   },
   mounted() {
     this.activeTab = 1; // 預設 highlight 第1個 tab
-    this.deliver = this.item.deliverService
+    this.deliver = this.item.deliverService;
   },
-}
+};
 </script>
 
 <style scoped>
-@import '/assets/scss/common.scss';
-@import '/assets/scss/product/detail/tab_intro.scss';
+@import "/assets/scss/common.scss";
+@import "/assets/scss/product/detail/tab_intro.scss";
 </style>

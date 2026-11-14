@@ -1,6 +1,6 @@
 export default {
 
-  name: '涼感魔力彈韌床墊-2.54cm',
+  name: '小奢柔軟｜飯店合金',
 
   tag_ch: ['軟有支撐', '家用型', '高強度串聯', '2.54cm乳膠', '飯店合金',],
   tag_en: ['soft_with_support', 'home_use', 'high_strength_series', '2.54cm_latex', 'hotel_alloy',],
