@@ -75,17 +75,17 @@ export default {
       modules: [Autoplay, Navigation, Pagination],
       banners: [
         {
-          img_pc: "/assets/images/index/banner_261030_pc.jpg",
-          img_mo: "/assets/images/index/banner_261030_mo.jpg",
-          name: "banner_261030",
+          img_pc: "/assets/images/index/banner_261120_pc.jpg",
+          img_mo: "/assets/images/index/banner_261120_mo.jpg",
+          name: "banner_261120",
           title: ".",
           desc: ".",
           btn_link: "",
         },
         {
-          img_pc: "/assets/images/index/banner_261022_pc.jpg",
-          img_mo: "/assets/images/index/banner_261022_mo.jpg?0917",
-          name: "banner_261022",
+          img_pc: "/assets/images/index/banner_261030_pc.jpg",
+          img_mo: "/assets/images/index/banner_261030_mo.jpg",
+          name: "banner_261030",
           title: ".",
           desc: ".",
           btn_link: "",

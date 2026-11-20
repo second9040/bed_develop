@@ -44,9 +44,9 @@ deliverService: {
     ],
     hardness_degree: 3,
     image_intro: [
-      '/assets/images/product/bed/13/structure.jpg',
-      '/assets/images/product/bed/13/feature.jpg',
-      '/assets/images/product/bed/13/size.jpg'
+      '/assets/images/product/bed/13/structure.jpg?261120',
+      '/assets/images/product/bed/13/feature.jpg?261120',
+      '/assets/images/product/bed/13/size.jpg?261120'
     ],
     tab_content: [
       {

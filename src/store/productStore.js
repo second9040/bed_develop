@@ -15,7 +15,7 @@ export default {
   pocket_spring_2, // 國民雲朵床墊-厚棉襯, tag: ['軟硬適中','家用型',	'獨立筒',	'厚實棉襯', '直排式'], ['medium_hardness','home_use',	'individual_spring', 'thick_cotton_lining', 'straight_through_type']
   pocket_spring_3, // 雲朵舒壓床墊2.54乳膠, tag: ['偏軟','家用型',	'獨立筒',	'2.54cm乳膠', '直排式'], ['soft','home_use',	'individual_spring', '2.54cm_latex', 'straight_through_type']
   pocket_spring_4, // 柔雲舒壓床墊-5.08乳膠, tag: ['偏軟','家用型',	'獨立筒',	'5.08cm乳膠', '直排式'], ['soft','home_use',	'individual_spring', '5.08cm_latex', 'straight_through_type']
-  pocket_spring_5, // 穩貼睏飽｜蜂巢獨立筒, tag: ['軟硬適中', '獨立筒'], ['medium_hardness', 'individual_spring']
+  pocket_spring_5, // [bed13] 穩貼睏飽｜蜂巢獨立筒, tag: ['軟硬適中', '獨立筒'], ['medium_hardness', 'individual_spring']
 
   lifted_storage_bed_1, // 原廠油壓式掀床-有框版, tag: [油壓式掀床架],[hydraulic_bed_lift]
   cabinet_storage_bed_1, // 雙拼木心板床架-有抽屜, tag: [雙拼式床架],[double_bed_frame]

@@ -99,7 +99,8 @@
 
 .buyNow {
   border-radius: 25px;
-  margin: 0 calc(50% - 80px) 20px;
+  // margin: 0 calc(50% - 80px) 20px;
+  margin: 0 20px;
   width: 160px;
   border: solid 1px var(--color3-green);
   &:hover {
@@ -107,6 +108,10 @@
     border:solid 1px var(--color3-green);
     opacity: .8;
     color: #fff;
+  }
+  &:active {
+    background-color: var(--color3-green) !important;
+    opacity: .9;
   }
   @media (max-width: 991px) {
     margin-bottom: 70px;

@@ -16,15 +16,23 @@
               .detail_div 
                 .left
                   .img_container 
-                    img(:src="getImagePath(discount_obj.img)")
+                    img(
+                      :src="getImagePath(discount_obj.img)"
+                      :alt="discount_obj.img_alt"
+                    )
                 .right
                   .desc(v-html="transformURL(discount_obj.desc)")
           
-              button.buyNow.button.btn.btn-primary(
-                type="button" 
-                @click="buyNow(discount_obj)"
-              ) 馬上搶購
-                  
+              .d-flex.justify-content-center.mt-4
+                button.buyNow.button.btn.btn-primary(
+                  type="button" 
+                  @click="openLine"
+                ) LINE 預約試躺
+                button.buyNow.button.btn.btn-primary(
+                  type="button" 
+                  @click="buyNow(discount_obj)"
+                ) 馬上搶購
+                    
 </template>
 
 <script>
@@ -70,18 +78,22 @@ export default {
           return `<a href="${url}" target="_blank" style="color: #30526b; text-decoration: underline;">${url}</a>`;
         })
         .replace(phonePattern, (match) => {
-          return `<a href="tel: ${match.replace(/04-/, '+886-4-')}"  target="_blank" style="color: #30526b; text-decoration: underline;">${match}</a>`;
+          return `<a href="tel: ${match.replace(
+            /04-/,
+            "+886-4-"
+          )}"  target="_blank" style="color: #30526b; text-decoration: underline;">${match}</a>`;
         });
       return textWithLinks;
     },
-    buyNow(obj) {
-
-    },
+    buyNow(obj) {},
     goto(page, hash = null) {
       this.$router.push({
         name: page,
         hash: hash,
       });
+    },
+    openLine() {
+      window.open("https://lin.ee/MO8qYZ9", "_blank");
     },
   },
   mounted() {

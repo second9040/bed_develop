@@ -123,7 +123,7 @@ export default {
             text: "高強度*串聯式設計",
             key: "high_strength_series",
             hash: "#cs",
-            new: true,
+            // new: true,
             banners: [
               {
                 img_pc: "/assets/images/index/banner_kari02_pc.jpg",
