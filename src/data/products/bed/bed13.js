@@ -19,30 +19,33 @@ deliverService: {
   ],
   swiperDelay: 16000,
   desc: `
-<p> <span class="font-bold">🔹 交錯式獨立支撐 × 靜音無壓</span><br>
-緊密貼合身軀，打造無壓舒適睡眠<br>
-<p> <span class="font-bold">🔹 獨立筒 Pocket Spring 彈簧</span><br>
-使用高強度無紡布包裝、受壓不互擾<br>
-<p> <span class="font-bold">🔹 交錯式獨立筒</span><br>
-彈簧密集排列，強化使用年限<br>
-<p> <span class="font-bold">🔹 95%高純度超厚乳膠 (5.08cm)</span><br>
-貼合身體曲線，軟而不塌，高彈支撐，提高床墊耐用性<br>
-<p> <span class="font-bold">🔹 進口天絲棉 ，滑順觸感</span><br>
-高透氣X恆溫，從身到心都能好好放鬆深層入眠包覆<br>
-<p> <span class="font-bold">🔹360° 高密度 M型床緣強化結構</span><br>
-使用高密度M型護邊設計，從邊到角皆能穩穩支撐<br>
-
-</p>
-
+<p> <span class="font-bold">◆ 交錯式獨立支撐×靜音無壓</span><br>細緻承托身形，享受靜謐睡感</p>
+<p> <span class="font-bold">◆ 獨立筒Pocket Spring 彈簧</span><br>獨立受力，降低翻身震動干擾</p>
+<p> <span class="font-bold">◆ 交錯式獨立筒</span><br>高密度交錯排列，強化承托耐用性</p>
+<p> <span class="font-bold">◆ 雙層減震吸壓棉襯</span><br>吸收翻身震動，提升睡眠舒適度</p>
+<p> <span class="font-bold">◆ 95%高純度天然乳膠</span><br>柔彈乳膠，細膩包覆身形</p>
+<p> <span class="font-bold">◆ 進口天絲棉，滑順觸感</span><br>透氣調溫，享受柔滑舒適睡感</p>
+<p> <span class="font-bold">◆ 360° 高密度M型床緣強化結構</span><br>強化邊角支撐，穩固落座不易陷</p>
 `,
+  thick_option: ["1倍厚(2.54cm)", "2倍厚(5.08cm)"],
     size_obj: [
-      { size: '單人3*6.2尺(91*188cm)', ori_price: 14800, discount_price: 12800 },
-      { size: '單人加大3.5*6.2尺(106*188cm)', ori_price: 14980, discount_price: 12980 },
-      { size: '標準雙人5*6.2尺(152*188cm)', ori_price: 20800, discount_price: 18800 },
-      { size: '雙人加大6*6.2尺(182*188cm)', ori_price: 22800, discount_price: 20800 },
-      { size: 'King size6*7尺(182*212cm)', ori_price: 26800, discount_price: 24800 },
+          { size: '單人3*6.2尺(91*188cm)', 
+            ori_price1: 14800, ori_price2: 18880,
+            discount_price1: 12800, discount_price2: 16880 },
+          { size: '單人加大3.5*6.2尺(106*188cm)', 
+            ori_price1: 14980, ori_price2: 18980,
+            discount_price1: 12980, discount_price2: 16980 },
+          { size: '標準雙人5*6.2尺(152*188cm)', 
+            ori_price1: 19800, ori_price2: 23800,
+            discount_price1: 17800, discount_price2: 21800 },
+          { size: '雙人加大6*6.2尺(182*188cm)', 
+            ori_price1: 23800, ori_price2: 27800,
+            discount_price1: 21800, discount_price2: 25800 },
+          { size: 'King size6*7尺(182*212cm)', 
+            ori_price1: 27800, ori_price2: 29800,
+            discount_price1: 25800, discount_price2: 27800 },
     ],
-    hardness_degree: 3,
+    hardness_degree: 4,
     image_intro: [
       '/assets/images/product/bed/13/structure.jpg?261120',
       '/assets/images/product/bed/13/feature.jpg?261120',

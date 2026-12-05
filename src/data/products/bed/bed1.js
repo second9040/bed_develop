@@ -13,13 +13,12 @@ export default {
 
   },
     img: [
-      'hZuaxaS5uII',
-      '/assets/images/product/bed/1/1.jpg?251009',
-      '/assets/images/product/bed/1/2.jpg',
-      '/assets/images/product/bed/1/3.jpg',
-      '/assets/images/product/bed/1/4.jpg',
-      '/assets/images/product/bed/1/5.png?251222',
-      '/assets/images/product/bed/1/6.jpg',
+      // 'hZuaxaS5uII',
+      '/assets/images/product/bed/1/1.jpg?261205',
+      '/assets/images/product/bed/1/2.jpg?261205',
+      '/assets/images/product/bed/1/3.jpg?261205',
+      '/assets/images/product/bed/1/4.jpg?261205',
+      '/assets/images/product/bed/1/5.jpg?261205',
     ],
   swiperDelay: 10500,
   desc: `
@@ -30,13 +29,23 @@ export default {
 <p> <span class="font-bold">🔹 進口天絲棉 × 四季恆溫</span><br>絲滑觸感，最天然的恆溫計，敏感肌首選</p>
 <p> <span class="font-bold">🔹 360° M字型床緣加固</span><br>床緣強化設計，坐臥穩固防滑落，安全感滿分。</p>
 `,
-    
+      thick_option: ["1cm","1倍厚(2.54cm)", "2倍厚(5.08cm)"],
     size_obj: [
-      { size: '單人3*6.2尺(91*188cm)', ori_price: 8800, discount_price: 6800 },
-      { size: '單人加大3.5*6.2尺(106*188cm)', ori_price: 8980, discount_price: 6980 },
-      { size: '標準雙人5*6.2尺(152*188cm)', ori_price: 11800, discount_price: 9800 },
-      { size: '雙人加大6*6.2尺(182*188cm)', ori_price: 16800, discount_price: 14800 },
-      { size: 'King size6*7尺(182*212cm)', ori_price: 20800, discount_price: 18800 },
+      { size: '單人3*6.2尺(91*188cm)', 
+        ori_price1: 10880, ori_price2: 12800, ori_price3: 16880, 
+        discount_price1: 8800, discount_price2: 10800, discount_price3: 14880 },
+      { size: '單人加大3.5*6.2尺(106*188cm)', 
+        ori_price1: 10980, ori_price2: 12980, ori_price3: 16980, 
+        discount_price1: 8980, discount_price2: 10980, discount_price3: 14980 },
+      { size: '標準雙人5*6.2尺(152*188cm)', 
+        ori_price1: 13880, ori_price2: 18800, ori_price3: 23800, 
+        discount_price1: 11880, discount_price2: 16800, discount_price3: 21800 },
+      { size: '雙人加大6*6.2尺(182*188cm)', 
+        ori_price1: 20880, ori_price2: 21800, ori_price3: 26800, 
+        discount_price1: 18880, discount_price2: 19800, discount_price3: 24800 },
+      { size: 'King size6*7尺(182*212cm)', 
+        ori_price1: 22800, ori_price2: 25800, ori_price3: 32800, 
+        discount_price1: 20800, discount_price2: 23800, discount_price3: 30800 },
     ],
     hardness_degree: 6,
     image_intro: [

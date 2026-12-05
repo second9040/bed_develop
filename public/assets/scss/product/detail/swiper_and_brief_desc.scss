@@ -113,19 +113,6 @@
       //   }
       // }
     }
-    .discount_price {
-      font-size: 30px;
-      margin: 15px 0;
-      color: var(--color8-price-red);
-    }
-    .starting_at {
-      font-size: 14px;
-    }
-    .price {
-      margin: 15px;
-      text-decoration: line-through;
-      color: #aaa;
-    }
     .sizeDiv {
       margin: 25px 0 10px;
       h5 {
@@ -135,6 +122,40 @@
         }
       }
     }
+    .thickOption {
+      margin-bottom: 10px;
+        h5 {
+          width: 160px;
+
+          @media (max-width: 576px) {
+            width: 90px;
+          }
+        }
+
+        .button-div {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 10px;
+
+          @media (max-width: 1399px) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        button {
+          width: 100%;
+          border-radius: 5px;
+          font-size: 14px;
+          @media (max-width: 991px) {
+              font-size: 16px;
+          }
+          &.active {
+            background-color: #0079af;
+            color: #fff;
+            border-color: #0079af;
+          }
+        }
+      }
 
     .amountDiv {
       margin: 5px 0 15px;
@@ -145,7 +166,8 @@
         }
       }
       .number-input-container {
-        width: 170px; // .decrement + input + .increment 的寬度
+        // width: 170px; // .decrement + input + .increment 的寬度
+        width: calc(50% - 3px);
         height: 40px;
         display: flex;
         align-items: center;
@@ -178,7 +200,7 @@
       }
 
       .number-input {
-        width: 100px;
+        width: calc(50% - -13px);
         text-align: center;
         outline: none;
         border: none;
@@ -194,6 +216,37 @@
         -moz-appearance: textfield;
       }
     }
+
+  .priceDiv {
+    h5 {
+      width: 160px;
+      margin-bottom: 0;
+      @media (max-width: 576px) {
+        width: 90px;
+      }
+    }
+    .discount_price {
+      font-size: 30px;
+      margin: 15px 0;
+      color: var(--color8-price-red);
+      font-weight: bold;
+    }
+
+    .starting_at {
+      font-size: 14px;
+    }
+
+    .price {
+      margin: 15px;
+      text-decoration: line-through;
+      font-weight: bold;
+      color: #0079af;
+        @media (max-width: 576px) {
+          display: block !important;
+          margin: 0;
+        }
+    }
+  }
 
     .button_div {
       margin: 30px 0;

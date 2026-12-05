@@ -342,3 +342,9 @@
       bottom: 5px !important;
     }
 }
+
+
+.product_detail .desc :deep(p) {
+  margin-bottom: 5px;
+}
+ 

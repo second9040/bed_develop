@@ -24,20 +24,32 @@ deliverService: {
   ],
   swiperDelay: 10500,
   desc: `
-<p> <span class="font-bold">🔹飯店級奢華 × 高回彈X 航太睡眠</span><br>外柔內剛、穩中帶彈，撐得住重壓，也接得住疲憊</p>
-<p> <span class="font-bold">🔹 含鈦彈簧核心｜航太科技首選</span><br>採用航太科技鈦合金彈簧，堅韌輕盈，更具續航力</p>
-<p> <span class="font-bold">🔹 高強度串聯式設計™</span><br>使用此專利結構，讓床體躺具有星空漂浮感，延展性更佳</p>
-<p> <span class="font-bold">🔹 3重抗壓保護網</span><br>多重防護設計，減少單點壓迫，達到100%衝擊隔離效果，提高床墊耐用性</p>
-<p> <span class="font-bold">🔹 95%高純度天然乳膠</span><br>1 吋(2.54CM)厚，深入每一吋釋壓點，層層呵護柔彈包覆</p>
-<p> <span class="font-bold">🔹 i-COLD®極凍涼感紗</span><br>日本專利冰感科技，迅速散熱即觸即涼，不用開冷氣就很涼</p>
+<p> <span class="font-bold">◆ 飯店級奢華×高回彈×航太睡眠</span><br>外柔內剛，享受輕盈柔彈睡感</p>
+<p> <span class="font-bold">◆ 含鈦彈簧核心｜航太科技首選</span><br>堅韌輕盈，兼具回彈與耐用性</p>
+<p> <span class="font-bold">◆ 高強度串聯式設計</span><br>強化彈性延展，營造輕盈漂浮感</p>
+<p> <span class="font-bold">◆ 3重抗壓保護網</span><br>多重緩衝防護，分散局部受力</p>
+<p> <span class="font-bold">◆ 95%高純度天然乳膠</span><br>柔彈乳膠，細膩包覆身形</p>
+<p> <span class="font-bold">◆ 進口天絲棉，滑順觸感</span><br>透氣調溫，享受柔滑舒適睡感</p>
 
 `,
+  thick_option: ["1倍厚(2.54cm)", "2倍厚(5.08cm)"],
+
     size_obj: [
-      { size: '單人3*6.2尺(91*188cm)', ori_price: 14800, discount_price: 13800 },
-      { size: '單人加大3.5*6.2尺(106*188cm)', ori_price: 14980, discount_price: 13980 },
-      { size: '標準雙人5*6.2尺(152*188cm)', ori_price: 22800, discount_price: 20800 },
-      { size: '雙人加大6*6.2尺(182*188cm)', ori_price: 26800, discount_price: 24800 },
-      { size: 'King size6*7尺(182*212cm)', ori_price: 30800, discount_price: 28800 },
+      { size: '單人3*6.2尺(91*188cm)', 
+        ori_price1: 13800, ori_price2: 16880,
+        discount_price1: 11800, discount_price2: 14880 },
+      { size: '單人加大3.5*6.2尺(106*188cm)', 
+        ori_price1: 13980, ori_price2: 16980,
+        discount_price1: 11980, discount_price2: 14980 },
+      { size: '標準雙人5*6.2尺(152*188cm)', 
+        ori_price1: 19800, ori_price2: 24800,
+        discount_price1: 17800, discount_price2: 22800 },
+      { size: '雙人加大6*6.2尺(182*188cm)', 
+        ori_price1: 23800, ori_price2: 29800,
+        discount_price1: 21800, discount_price2: 27800 },
+      { size: 'King size6*7尺(182*212cm)', 
+        ori_price1: 26800, ori_price2: 32800,
+        discount_price1: 24800, discount_price2: 30800 },
     ],
     hardness_degree: 3,
     image_intro: [

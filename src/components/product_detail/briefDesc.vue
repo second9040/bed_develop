@@ -12,9 +12,6 @@
 
     .desc
       p(v-html="item.desc")
-    //- span.discount_price NT$ {{ addComma(selected_size.discount_price) }}
-    //- span.discount_price.starting_at(v-if="item.starting_at") 起
-    //- span.price NT$ {{ addComma(selected_size.ori_price) }}
     .sizeDiv.d-flex.align-items-center
       h5 選擇尺寸
       multiselect.w-100(
@@ -34,6 +31,18 @@
         template(v-slot:noResult)
           span 查無選項
 
+    .thickOption.d-flex.align-items-center
+      h5 乳膠厚度
+      .w-100.button-div
+        button(
+          v-for="(thick, index) in item.thick_option"
+          :key="index"
+          type="button"
+          class="btn btn-outline-primary"
+          :class="{'active': selected_thick_index === index}"
+          @click="selected_thick_index = index"
+        ) {{ thick }}
+
     .amountDiv.d-flex.align-items-center
       h5 選擇數量
       .w-100
@@ -51,6 +60,14 @@
           )
           span.increment(@click="changeAmount(1)")
             i.bi.bi-chevron-right
+
+
+    .priceDiv.d-flex.align-items-center
+      h5 優惠價格
+      .w-100
+        span.discount_price NT$ {{ addComma(selectedDiscountPrice) }}
+        span.discount_price.starting_at(v-if="item.starting_at") 起
+        span.price NT$ {{ addComma(selectedOriPrice) }}
 
     .button_div.d-flex.align-items-center
       button.add_cart.button.btn.btn-outline-primary(type="button" @click="showModal(item)") 加入購物車
@@ -72,6 +89,7 @@ export default {
       selected_size: "",
       select_amount: 1,
       mainSwiper: null,
+      selected_thick_index: 0,
     };
   },
   props: {
@@ -107,6 +125,22 @@ export default {
     if (this.item.size_obj.length > 0) {
       this.selected_size = this.item.size_obj[0];
     }
+
+    this.selected_thick_index = 0;
+  },
+  computed: {
+    selectedOriPrice() {
+      if (!this.selected_size) return 0;
+
+      const index = this.selected_thick_index + 1;
+      return this.selected_size[`ori_price${index}`];
+    },
+    selectedDiscountPrice() {
+      if (!this.selected_size) return 0;
+
+      const index = this.selected_thick_index + 1;
+      return this.selected_size[`discount_price${index}`];
+    },
   },
 };
 </script>

@@ -48,7 +48,7 @@
                 ul
                   li(@click="goto('product_list', '#cs', null, 'mattresses', 'structure', 'high_strength_series')") 
                     //- img.new_icon(src="/assets/images/index/headerIcon_new.png")
-                    a(href="javascript: void(0)") 高強度*串聯式設計
+                    a(href="javascript: void(0)") 串聯式彈簧
                   li(@click="goto('product_list', '#ps', null, 'mattresses', 'structure', 'individual_spring')") 
                     a(href="javascript: void(0)") 獨立筒型彈簧
 
