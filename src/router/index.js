@@ -73,6 +73,11 @@ const router = createRouter({
       name: 'bed_knowledge_detail',
       component: () => import('../views/bed_knowledge_detail.vue'),
     },
+    {
+      path: '/full_description',
+      name: 'full_description',
+      component: () => import('../views/full_description.vue'),
+    },
     // {
     //   path: '/about',
     //   name: 'about',

@@ -197,7 +197,7 @@ export default {
         name: "Q彈緊實｜Q彈簧",
         price: 9000,
         desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
-        hardness_degree: 3,
+        hardness_degree: 4,
         tag_en: ['medium_hardness', 'home_use', 'high_strength_series', '2.54cm_latex', 'Q_spring'],
       },
       {
@@ -307,7 +307,7 @@ export default {
         name: "穩貼睏飽｜蜂巢獨立筒",
         price: 12800,
         desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
-        hardness_degree: 3,
+        hardness_degree: 4,
         tag_en: ['medium_hardness', 'individual_spring']
       },
     ],

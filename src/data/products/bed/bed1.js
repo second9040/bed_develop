@@ -22,12 +22,13 @@ export default {
     ],
   swiperDelay: 10500,
   desc: `
-<p> <span class="font-bold">🔹 高支撐 × 高穩定 × 高耐用</span><br>紮實結構精準承托脊椎，穩定減壓釋放腰背負擔。</p>
-<p> <span class="font-bold">🔹 高碳鋼 Bonnell 彈簧 × SGS 認證</span><br>高碳鋼彈簧耐壓不變形，通過萬次翻身壓測。</p>
-<p> <span class="font-bold">🔹 高強度串聯式設計™</span><br><span class="font-bold">(S-Grid 串聯專利)</span>改革創新提高彈簧密度，達到低干擾特性</p>
-<p> <span class="font-bold">🔹 雙層抗干擾張力棉襯</span><br>雙倍厚度吸壓棉，減少翻身震動並延長床墊壽命。</p>
-<p> <span class="font-bold">🔹 進口天絲棉 × 四季恆溫</span><br>絲滑觸感，最天然的恆溫計，敏感肌首選</p>
-<p> <span class="font-bold">🔹 360° M字型床緣加固</span><br>床緣強化設計，坐臥穩固防滑落，安全感滿分。</p>
+<p> <span class="font-bold">◆ 高支撐×高穩定×高耐用</span><br>紮實承托脊椎，減輕腰背負擔</p>
+<p> <span class="font-bold">◆ 高碳鋼Bonnell 彈簧× SGS 認證</span><br>高強度耐壓，長效支撐不易變形</p>
+<p> <span class="font-bold">◆ 高強度串聯式設計</span><br>高密度串聯結構，強化受力穩定性</p>
+<p> <span class="font-bold">◆ 雙層減震吸壓棉襯</span><br>吸收翻身震動，提升睡眠舒適度</p>
+<p> <span class="font-bold">◆ 天然乳膠，貼合身體曲線</span><br>柔彈服貼，舒緩肩頸與腰臀壓力</p>
+<p> <span class="font-bold">◆ 進口天絲棉，滑順觸感</span><br>透氣調溫，享受柔滑舒適睡感</p>
+<p> <span class="font-bold">◆ 360° 高密度M型床緣強化結構</span><br>強化邊角支撐，穩固落座不易陷</p>
 `,
       thick_option: ["1cm","1倍厚(2.54cm)", "2倍厚(5.08cm)"],
     size_obj: [

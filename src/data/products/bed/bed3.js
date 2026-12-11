@@ -14,12 +14,12 @@ export default {
     img: [
       'vPgK71qnAL4',
       'n8NJe8928b8',
-      '/assets/images/product/bed/3/1.jpg?251009',
-      '/assets/images/product/bed/3/2.jpg',
-      '/assets/images/product/bed/3/3.jpg',
-      '/assets/images/product/bed/3/4.jpg',
-      '/assets/images/product/bed/3/5.jpg',
-      '/assets/images/product/bed/3/6.jpg',
+      '/assets/images/product/bed/3/1.jpg?261211',
+      '/assets/images/product/bed/3/2.gif?261211',
+      '/assets/images/product/bed/3/3.jpg?261211',
+      '/assets/images/product/bed/3/4.jpg?261211',
+      '/assets/images/product/bed/3/5.jpg?261211',
+      // '/assets/images/product/bed/3/6.jpg?261211',
     ],
   swiperDelay: 16000,
 

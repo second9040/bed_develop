@@ -50,7 +50,7 @@ export default {
         {
           name: "10年保固",
           desc:
-            "✔床皆是職人手作<br> ✔訂購後7個工作天內交貨<br> ✔10年保固<br> ✔15年責任承擔<br><br> 每張床墊都是專屬於你、為你打造，品質有保證！",
+            "✔床皆是職人手作<br> ✔訂購後7個工作天內交貨<br> ✔10年保固<br> ✔15年責任承擔<br><br> 每張床墊都是專屬於你、為你打造，品質有保證！<br><br><a href='/full_description'  style='color: #da0066 !important;'>完整說明</a>",
           img: "/assets/images/index/qa_4.png",
         },
       ],
