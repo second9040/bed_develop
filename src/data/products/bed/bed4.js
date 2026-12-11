@@ -14,12 +14,12 @@ deliverService: {
 
   },
     img: [
-      '0PI9KTcAs7I',
+      // '0PI9KTcAs7I',
       '/assets/images/product/bed/4/1.jpg?261211',
       '/assets/images/product/bed/4/2.jpg?261211',
       '/assets/images/product/bed/4/3.jpg?261211',
       '/assets/images/product/bed/4/4.gif?261211',
-      // '/assets/images/product/bed/4/5.jpg?261211',
+      '/assets/images/product/bed/4/5.jpg?261211',
       // '/assets/images/product/bed/4/6.jpg?261211',
   ],
   swiperDelay: 10500,
