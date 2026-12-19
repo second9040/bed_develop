@@ -97,32 +97,33 @@ export default {
     return {
       site_obj: [
         {
-          img: "/assets/images/experience_site/site1.png",
+          img: "/assets/images/experience_site/site1.jpg?261219",
           title: "忠明旗艦店 - 體驗免預約",
           sub_title: [
             {
               title: "● 體驗地址",
               content: ["台中市北區忠明路234號"],
-              map: "https://maps.app.goo.gl/SdT2S3j7pAErf8UB7"
+              map: "https://maps.app.goo.gl/SdT2S3j7pAErf8UB7",
             },
             {
               title: "● 營業時間",
-              content: ["週一至週日 10:00 ~21: 30"]
+              content: ["週一至週日 10:00 ~21: 30"],
             },
             {
-              title: "● 特色商品",
+              title: "● 展示床款",
               content: [
                 "硬式獨立筒（單人加大）",
-                "非常扎實硬式獨立筒（標準雙人）",
-                "高碳鋼Q床（標準雙人）",
-                "Q彈簧（標準雙人）",
-                "--更多請到店體驗--"
-              ]
+                "家用獨立筒（標準雙人）",
+                "合金彈簧床（標準雙人）",
+                "Q彈簧（雙人加大）",
+                "高碳鋼床 (單人加大/標準雙人)",
+                "➤更多專業服務請到門店體驗",
+              ],
             },
-          ]
+          ],
         },
         {
-          img: "/assets/images/experience_site/site2.png",
+          img: "/assets/images/experience_site/site2.png?261219",
           title: "東山分店 - 體驗免預約",
           sub_title: [
             {
@@ -132,21 +133,22 @@ export default {
             },
             {
               title: "● 營業時間",
-              content: ["週一至週日 11:00 ~19: 30"]
+              content: ["週一至週日 11:00 ~19: 30"],
             },
             {
               title: "● 特色商品",
               content: [
-                "硬式獨立筒（單人加大）",
-                "非常扎實硬式獨立筒（標準雙人）",
-                "高碳鋼Q床（標準雙人）",
-                "Q彈簧（標準雙人）",
-                "--更多請到店體驗--"
-              ]
+                "家用獨立筒（單人加大）",
+                "家用獨立筒（標準雙人）",
+                "合金彈簧床（標準雙人）",
+                "Q彈簧（雙人加大）",
+                "高碳鋼床 (單人加大/標準雙人)",
+                "➤更多專業服務請到門店體驗",
+              ],
             },
-          ]
+          ],
         },
-      ]
+      ],
     };
   },
   computed: {
@@ -171,9 +173,7 @@ export default {
       });
       return textWithLinks;
     },
-    buyNow(obj) {
-
-    },
+    buyNow(obj) {},
     goto(page, hash = null) {
       this.$router.push({
         name: page,
@@ -181,8 +181,7 @@ export default {
       });
     },
   },
-  mounted() {
-  },
+  mounted() {},
 };
 </script>
 

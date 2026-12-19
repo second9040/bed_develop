@@ -14,6 +14,7 @@ export default {
   },
     img: [
       // 'hZuaxaS5uII',
+      '/assets/images/product/bed/1/mp4_1.mp4?261219',
       '/assets/images/product/bed/1/1.jpg?261205',
       '/assets/images/product/bed/1/2.jpg?261205',
       '/assets/images/product/bed/1/3.jpg?261205',

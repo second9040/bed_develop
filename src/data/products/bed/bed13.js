@@ -16,6 +16,8 @@ deliverService: {
       '/assets/images/product/bed/13/1.jpg',
       '/assets/images/product/bed/13/2.jpg',
       '/assets/images/product/bed/13/3.jpg',
+      '/assets/images/product/bed/13/4.gif',
+      '/assets/images/product/bed/13/5.jpg',
   ],
   swiperDelay: 16000,
   desc: `

@@ -16,7 +16,19 @@
           :key='index'
         )
           // 判斷是不是 YouTube ID（沒有副檔名）
-          template(v-if="!item.match(/\.jpg|\.png|\.jpeg|\.webp|\.gif/i)")
+          // MP4
+          video(
+            v-if="item.split('?')[0].toLowerCase().endsWith('.mp4')"
+            :src="item"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+          )
+
+          // YouTube
+          template(v-else-if="!/\.(jpg|png|jpeg|webp|gif)/i.test(item)")
             .video-wrapper
               iframe(
                 :src="`https://www.youtube.com/embed/${item}?rel=0&autoplay=1&mute=1&loop=1&playlist=${item}`"
@@ -46,7 +58,18 @@
         :key='index'
         )
           // 判斷是不是 YouTube ID（沒有副檔名）
-          template(v-if="!img.match(/\.jpg|\.png|\.jpeg|\.webp|\.gif/i)")
+          video(
+            v-if="img.split('?')[0].toLowerCase().endsWith('.mp4')"
+            :src="img"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+          )
+
+          // YouTube
+          template(v-else-if="!/\.(jpg|png|jpeg|webp|gif)/i.test(img)")
             .video-wrapper
               iframe(
                 :src="`https://www.youtube.com/embed/${img}?rel=0&autoplay=1&mute=1&loop=1&playlist=${img}`"
@@ -195,5 +218,12 @@ export default {
   width: 177.78%; /* 🟢 16 / 9 = 1.7778，這樣能剛好填滿1:1容器 */
   height: 100%;
   transform: translate(-50%, -50%);
+}
+
+video {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  display: block;
 }
 </style>

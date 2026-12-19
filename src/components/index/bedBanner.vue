@@ -75,9 +75,9 @@ export default {
       modules: [Autoplay, Navigation, Pagination],
       banners: [
         {
-          img_pc: "/assets/images/index/banner_261120_pc.jpg",
-          img_mo: "/assets/images/index/banner_261120_mo.jpg",
-          name: "banner_261120",
+          img_pc: "/assets/images/index/banner_261219_pc.jpg",
+          img_mo: "/assets/images/index/banner_261219_mo.jpg",
+          name: "banner_261219",
           title: ".",
           desc: ".",
           btn_link: "",
