@@ -4,7 +4,7 @@ import { lifted_storage_bed_1, cabinet_storage_bed_1, japanese_style_bed_1, leat
 
 export default {
   hard_spring_1, // [bed1] 硬啦超穩｜高碳鋼硬床, tag: ['硬有服貼', '家用型', '高強度串聯', '1cm乳膠', '高碳鋼'], ['hard_and_sticky', 'home_use', 'high_strength_series', '1cm_latex', 'high_carbon_steel']
-  pocket_spring_1, // [bed2] 無感翻身｜獨立筒, tag: ['偏軟','家用型',	'獨立筒',	'1cm乳膠', '直排式'], ['soft','home_use',	'individual_spring', '1cm_latex', 'straight_through_type]
+  pocket_spring_1, // [bed2] 無感翻身 | 硬式獨立筒​, tag: ['偏軟','家用型',	'獨立筒',	'1cm乳膠', '直排式'], ['soft','home_use',	'individual_spring', '1cm_latex', 'straight_through_type]
   elastic_spring_1, // [bed3] Q彈緊實｜Q彈簧, tag: ['軟硬適中', '家用型', '高強度串聯', '2.54cm乳膠', 'Q彈簧'], ['medium_hardness', 'home_use', 'high_strength_series', '2.54cm_latex', 'Q_spring']
   titanium_spring_1, // [bed4] 小奢柔軟｜飯店合金, tag: ['軟有支撐', '家用型', '高強度串聯', '2.54cm乳膠', '飯店合金'], ['soft_with_support', 'home_use', 'high_strength_series', '2.54cm_latex', 'hotel_alloy']
   alternating_spring_1, // [bed5] 夢幻之星床墊-5.08cm乳膠, tag: ['偏軟', '家用型', '獨立筒', '5.08cm乳膠', '蜂巢式'], ['soft', 'home_use', 'individual_spring', '5.08cm_latex', 'honeycomb_style']

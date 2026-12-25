@@ -1,6 +1,6 @@
 
 export default {
-  name: '無感翻身｜獨立筒',
+  name: '無感翻身 | 硬式獨立筒​',
   tag_ch: ['偏軟', '家用型', '獨立筒', '1cm乳膠', '直排式'],
   tag_en: ['soft', 'home_use', 'individual_spring', '1cm_latex', 'straight_through_type'],
   deliverService: {
@@ -34,16 +34,11 @@ export default {
   thick_option: ["1倍厚(2.54cm)", "2倍厚(5.08cm)"],
 
     size_obj: [
-      { size: '單人3*6.2尺(91*188cm)', ori_price1: 16800, ori_price2: 20880, 
-        discount_price1: 14800, discount_price2: 18880 },
-      { size: '單人加大3.5*6.2尺(106*188cm)', ori_price1: 16980, ori_price2: 20980, 
-        discount_price1: 14980, discount_price2: 18980 },
-      { size: '標準雙人5*6.2尺(152*188cm)', ori_price1: 22800, ori_price2: 25800, 
-        discount_price1: 20800, discount_price2: 23800 },
-      { size: '雙人加大6*6.2尺(182*188cm)', ori_price1: 25800, ori_price2: 28800,  
-        discount_price1: 23800, discount_price2: 26800 },
-      { size: 'King size6*7尺(182*212cm)', ori_price1: 29800, ori_price2: 32800,  
-        discount_price1: 27800, discount_price2: 30800 },
+      { size: '單人3*6.2尺(91*188cm)', ori_price1: 16800, ori_price2: 21880, discount_price1: 14800, discount_price2: 19880 },
+      { size: '單人加大3.5*6.2尺(106*188cm)', ori_price1: 16980, ori_price2: 21980, discount_price1: 14980, discount_price2: 19980 },
+      { size: '標準雙人5*6.2尺(152*188cm)', ori_price1: 22800, ori_price2: 26800, discount_price1: 20800, discount_price2: 24800 },
+      { size: '雙人加大6*6.2尺(182*188cm)', ori_price1: 25800, ori_price2: 30800,  discount_price1: 23800, discount_price2: 28800 },
+      { size: 'King size6*7尺(182*212cm)', ori_price1: 29800, ori_price2: 34800,  discount_price1: 27800, discount_price2: 32800 },
     ],
     hardness_degree: 3,
     image_intro: [

@@ -82,14 +82,6 @@ export default {
           desc: ".",
           btn_link: "",
         },
-        {
-          img_pc: "/assets/images/index/banner_261030_pc.jpg",
-          img_mo: "/assets/images/index/banner_261030_mo.jpg",
-          name: "banner_261030",
-          title: ".",
-          desc: ".",
-          btn_link: "",
-        },
         // {
         //   img_pc: "/assets/images/index/banner_260624_pc.png",
         //   img_mo: "/assets/images/index/banner_260624_mo.png",

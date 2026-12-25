@@ -108,7 +108,7 @@ export default {
           },
           {
             img: "/assets/images/product/bed/2/card.jpg",
-            name: "無感翻身｜獨立筒",
+            name: "無感翻身 | 硬式獨立筒​",
             price: 6800,
             desc: "適合容易腰酸者，擁有高支撐力，波浪般服貼腰際，享受扎實睡感...",
             hardness_degree: 3,

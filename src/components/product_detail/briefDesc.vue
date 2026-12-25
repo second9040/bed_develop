@@ -31,7 +31,7 @@
         template(v-slot:noResult)
           span 查無選項
 
-    .thickOption.d-flex.align-items-center
+    .thickOption.d-flex.align-items-center(v-if="hasThick")
       h5 乳膠厚度
       .w-100.button-div
         button(
@@ -62,7 +62,7 @@
             i.bi.bi-chevron-right
 
 
-    .priceDiv.d-flex.align-items-center
+    .priceDiv.d-flex.align-items-center(v-if="selectedPrice")
       h5 優惠價格
       .w-100
         span.discount_price NT$ {{ addComma(selectedDiscountPrice) }}
@@ -86,7 +86,7 @@ export default {
   data() {
     return {
       screenWidth: 0,
-      selected_size: "",
+      selected_size: null,
       select_amount: 1,
       mainSwiper: null,
       selected_thick_index: 0,
@@ -120,26 +120,37 @@ export default {
     showModal() {
       this.$emit("show-modal");
     },
-  },
-  mounted() {
-    if (this.item.size_obj.length > 0) {
-      this.selected_size = this.item.size_obj[0];
-    }
+    getPrice(size) {
+      if (!size) return null;
 
-    this.selected_thick_index = 0;
+      const suffix = this.hasThick ? this.selected_thick_index + 1 : "";
+      const ori = size[`ori_price${suffix}`];
+      const discount = size[`discount_price${suffix}`];
+
+      return ori && discount ? { ori, discount } : null;
+    },
   },
   computed: {
+    hasThick() {
+      return !!this.item.thick_option?.length;
+    },
+    selectedPrice() {
+      return this.getPrice(this.selected_size);
+    },
     selectedOriPrice() {
-      if (!this.selected_size) return 0;
-
-      const index = this.selected_thick_index + 1;
-      return this.selected_size[`ori_price${index}`];
+      return this.selectedPrice?.ori || 0;
     },
     selectedDiscountPrice() {
-      if (!this.selected_size) return 0;
-
-      const index = this.selected_thick_index + 1;
-      return this.selected_size[`discount_price${index}`];
+      return this.selectedPrice?.discount || 0;
+    },
+  },
+  watch: {
+    // 一開始和換商品時，預設選第一個尺寸
+    "item.size_obj": {
+      immediate: true,
+      handler(list) {
+        this.selected_size = list?.[0] || null;
+      },
     },
   },
 };

@@ -36,6 +36,7 @@ export default {
     
     starting_at: true,
     size_obj: [
+      { size: '單人3*6.2尺(91*188cm)'/*, ori_price: 5500, discount_price: 5000*/ },
       { size: '單人加大3.5*6.2尺(106*188cm)', ori_price: 7800, discount_price: 5800 },
       { size: '標準雙人5*6.2尺(152*188cm)', ori_price: 9800, discount_price: 7800 },
       { size: '雙人加大6*6.2尺(182*188cm)', ori_price: 11800, discount_price: 9800 },
